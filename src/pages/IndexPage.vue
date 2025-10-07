@@ -33,8 +33,6 @@
   </div>
 </template>
 
-<script setup>
-//
 <script>
 import { useQuasar } from 'quasar'
 import { ref } from 'vue'
